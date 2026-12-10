@@ -33,7 +33,7 @@
             // 
             // button1
             // 
-            button1.Location = new Point(703, 27);
+            button1.Location = new Point(622, 45);
             button1.Name = "button1";
             button1.Size = new Size(75, 23);
             button1.TabIndex = 0;
@@ -45,7 +45,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(800, 500);
             Controls.Add(button1);
             Name = "PoleGry";
             Text = "PoleGry";
@@ -55,5 +55,6 @@
         #endregion
 
         private Button button1;
+        private Panel panel1;
     }
 }

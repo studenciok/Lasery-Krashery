@@ -21,7 +21,9 @@ namespace LaseryKraszery
         }
         private void button2_Click(object sender, EventArgs e)
         {
-
+            oknodialogu1 dialog1= new oknodialogu1();
+            dialog1.Show();
+            this.Hide();
         }
 
         private void button3_Click(object sender, EventArgs e)
