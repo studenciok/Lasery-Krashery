@@ -4,6 +4,9 @@
     <Compile Update="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="oknodialogu1.cs">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Update="PoleGry.cs">
       <SubType>Form</SubType>
     </Compile>
